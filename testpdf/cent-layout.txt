@@ -1,0 +1,166 @@
+                                                                                              Invoice Date                               Central Technology Limited
+        INVOICE                                                                               03/06/2025                                 Quantum Point
+                                                                                                                                         Sheepbridge Works
+         Radius Systems Limited                           Account Number                                                                 Sheepbridge Lane
+         Radius House
+         Berristow Lane   CENT09                          29684479                                                                       Chesterfield
+                          A HENDERSON - R PICAS - THEN S MANAN                                                                           Derbyshire
+         Alfreton         APV 598190                      Invoice Number
+         Derbyshire                                                                                                                      S41 9RX
+                                                          1191085                                                                        01246 266130
+         DE55 2JJ
+                                                          PO Reference                                                                   accounts@ct.uk
+             6666-5075 - 19389.39                                                                                                        VAT No: GB806297713
+             6661-5075 - 1072.07
+             1425-5000 - 425.40
+             6500-5075 - 44.94
+             1403-5000 - 63.35
+
+Description                                                                                 Quantity                 Unit Price                     VAT   Amount GBP
+
+Service: Enterprise Mobility + Security E3 - NCE - MB/AS
+Service Period: 01/06/2025 - 19/06/2025
+                                                                                             580.00                    5.5100                       20%       3,195.80
+Contract: Ms365 - Enterprise Mobility + Security E3 - NCE -
+MB/AS                                               6666-5075
+
+Service: Veeam Backup for O365 (per user)
+Service Period: 01/06/2025 - 30/06/2025                                                      582.00                    2.7000                       20%       1,571.40
+Contract: Veeam Backup for Office 365
+                                                              6666-5075
+
+Service: Office 365 E3 - NCE - MB/AS
+Service Period: 01/06/2025 - 30/06/2025                           6666-5075                  580.00                    22.0000                      20%      12,760.00
+Contract: Ms365 -Office 365 E3 - NCE - MB/AS
+
+Service: Microsoft 365 Business Premium - NCE - MB/AS
+Service Period: 01/06/2025 - 30/06/2025
+                                                                                              53.00                    18.1000                      20%         959.30
+Contract: Ms365 - Microsoft 365 Business Premium - NCE -
+MB/AS - AEON                                     6666-5075
+
+Service: Leased Line Circuit                         6661-5075
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    592.8400                     20%         592.84
+Contract: Connectivity - Leased Line RO2 - Primary - Hilcote
+
+Service: Leased Line Circuit
+                                               6661-5075
+Service Period: 01/06/2025 - 30/06/2025
+                                                                                               1.00                    479.2300                     20%         479.23
+Contract: Connectivity - Leased Line RO2 - Secondary -
+Hilcote
+
+Service: Leased Line Circuit                6661-5075
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    481.8900                     20%         481.89
+Contract: Connectivity - Leased Line - Radius Lurgan
+
+Service: Leased Line Circuit
+Service Period: 01/06/2025 - 30/06/2025                           1425-5000
+                                                                                               1.00                    393.0000                     20%         393.00
+Contract: Connectivity - Leased Line - RADIUS
+BLANDFORD
+
+Service: Veeam Backup for O365 (per user)
+Service Period: 01/06/2025 - 30/06/2025                            6666-5075                  53.00                    2.7000                       20%         143.10
+Contract: Veeam Backup for Office 365 - Aeon
+
+
+
+Company Registration No: 04579191. Registered Office: Quantum Point, Sheepbridge Works, Sheepbridge Lane, Chesterfield, Derbyshire, S41 9RX, GBR.
+Service: Project Plan 3 - NCE - MB/AS
+Service Period: 01/06/2025 - 30/06/2025                            6666-5075                   4.00                    24.7000                      20%      98.80
+Contract: Ms365 - Project Plan 3 - NCE - MB/AS
+
+
+Service: Cloud Backup - 1TB Storage               6500-5075
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    44.9400                      20%      44.94
+Contract: CT Secure Cloud Backup - Austria Backup
+
+Service: Microsoft 365 Business Premium - NCE - MB/AS    6666-5075
+Service Period: 01/06/2025 - 30/06/2025
+                                                                3.00                                                   18.1000                      20%      54.30
+Contract: Ms365 - Microsoft 365 Business Premium - NCE -
+MB/AS
+
+Service: Power BI Pro - NCE - MB/AS
+                                             6666-5075
+Service Period: 01/06/2025 - 30/06/2025                                                        8.00                    8.2000                       20%      65.60
+Contract: Ms365 - Power BI Pro - NCE - MB/AS - AEON
+
+
+Service: Broadband - MPF FTTC 80/20                   1403-5000
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    34.4500                      20%      34.45
+Contract: Connectivity - Fibre Broadband - 02838986402
+
+
+Service: Power BI Pro - NCE - MB/AS
+Service Period: 01/06/2025 - 30/06/2025                               6666-5075                4.00                    8.2000                       20%      32.80
+Contract: Ms365 - Power BI Pro - NCE - MB/AS
+
+Service: Managed Router — Mikrotik CCR
+Service Period: 01/06/2025 - 30/06/2025
+Contract: Connectivity - Leased Line - RADIUS
+                                                                 1425-5075                     1.00                    32.4000                      20%      32.40
+BLANDFORD
+
+Service: Exchange Online (Plan 2) - NCE - MB/AS
+Service Period: 01/06/2025 - 30/06/2025                6666-5075
+                                                                 3.00                                                  6.6000                       20%      19.80
+Contract: Ms365 - Exchange Online (Plan 2) - NCE - MB/AS
+- AEON
+
+Service: Managed Router — Mikrotik 2011
+                                                 1403-5000
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    18.9000                      20%      18.90
+Contract: Connectivity - Fibre Broadband - 02838986402
+
+
+Service: Telephone Line - MPF Fibre               1403-5000
+Service Period: 01/06/2025 - 30/06/2025                                                        1.00                    10.0000                      20%      10.00
+Contract: Connectivity - Fibre Broadband - 02838986402
+
+
+Service: Exchange Online (Plan 1) - NCE - MB/AS     6666-5075
+Service Period: 01/06/2025 - 30/06/2025                                                        2.00                    3.3000                       20%        6.60
+Contract: Ms365 - Exchange Online (Plan 1) - NCE - MB/AS
+
+
+
+
+                                                                                                                                              Subtotal    20,995.15
+
+                                                                                                                                  TOTAL VAT 20%            4,199.04
+
+                                                                                                                                                          25,194.19
+                                                                                                                                        TOTAL GBP
+                                                                                                                                                               0.00
+                                                                                                                               Less Amount Paid
+                                                                                                                                                          25,194.19
+                                                                                                                            AMOUNT DUE GBP
+
+
+
+
+Company Registration No: 04579191. Registered Office: Quantum Point, Sheepbridge Works, Sheepbridge Lane, Chesterfield, Derbyshire, S41 9RX, GBR.
+Due Date: 02/08/2025
+
+Standard Terms & Conditions Apply
+Account Name: Central Technology Ltd
+Account Number: 31596967
+Sort Code: 56-00-09
+
+
+
+*     If you are a Direct Debit customer,
+      payments will be taken on or around the
+      15th of every month.
+
+*     Please send remittance advices to
+      remittances@ct.uk or our postal address
+      at the top of this invoice
+
+
+
+
+Company Registration No: 04579191. Registered Office: Quantum Point, Sheepbridge Works, Sheepbridge Lane, Chesterfield, Derbyshire, S41 9RX, GBR.
+

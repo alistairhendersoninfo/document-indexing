@@ -1,0 +1,12 @@
+{
+  "name": "document-indexing",
+  "version": "1.0.0",
+  "description": "PDF invoice processing with training and detection modes",
+  "scripts": {
+    "build": "npx tailwindcss -i ./static/css/input.css -o ./static/css/output.css --watch",
+    "build-prod": "npx tailwindcss -i ./static/css/input.css -o ./static/css/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.5"
+  }
+}
